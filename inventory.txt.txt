@@ -1,0 +1,10 @@
+
+Laptops,50
+Keyboards,120
+Monitors,25
+Mouse,80
+USB Cables,150
+Headphones,40
+Printers,12
+Webcams,30
+Docking Stations,18
