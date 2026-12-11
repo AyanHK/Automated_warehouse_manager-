@@ -18,13 +18,3 @@ Checks for duplicate IDs, busy workers or robots, and empty task types.
 Concepts demonstrated
 
 Functions and parameters, lists and dictionaries, loops and conditionals, file handling with with open(), enumerate(), string splitting, the time module and input validation.
-
-Run it
-bash
-python warehouse.py
-
-Replace warehouse.py with your actual file name.
-
-Suggested topics: python, procedural-programming, error-handling, file-handling, simulation, warehouse-management, university-project
-
-I based this on your report, so check that the feature list matches your final code. In particular, confirm the run command, the inventory file format, and how the live display and report work.
