@@ -18,3 +18,8 @@ Checks for duplicate IDs, busy workers or robots, and empty task types.
 Concepts demonstrated
 
 Functions and parameters, lists and dictionaries, loops and conditionals, file handling with with open(), enumerate(), string splitting, the time module and input validation.
+
+Author:
+Ayan Hassan 
+Linked in :linkedin.com/in/ayan-hassan-kango-173899257 
+Github:github.com/AyanHK
